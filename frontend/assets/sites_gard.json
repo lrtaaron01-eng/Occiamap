@@ -1,0 +1,69 @@
+{
+  "department": "Gard",
+  "sites": [
+    {
+      "city": "Alès",
+      "name": "Place des Martyrs",
+      "address": "Pl. des Martyrs, 30100 Alès",
+      "weekday": 3,
+      "start_time": "17:00",
+      "end_time": "19:00"
+    },
+    {
+      "city": "Anduze",
+      "name": "Marché d'Anduze",
+      "address": "Centre, 30140 Anduze",
+      "weekday": 5,
+      "start_time": "09:00",
+      "end_time": "12:00"
+    },
+    {
+      "city": "Nîmes",
+      "name": "Les Halles",
+      "address": "Rue Général Perrier, 30000 Nîmes",
+      "weekday": 6,
+      "start_time": "10:00",
+      "end_time": "12:30"
+    },
+    {
+      "city": "Nîmes",
+      "name": "Jardins de la Fontaine",
+      "address": "Quai de la Fontaine, 30000 Nîmes",
+      "weekday": 2,
+      "start_time": "17:30",
+      "end_time": "19:00"
+    },
+    {
+      "city": "Uzès",
+      "name": "Place aux Herbes",
+      "address": "Place aux Herbes, 30700 Uzès",
+      "weekday": 6,
+      "start_time": "09:30",
+      "end_time": "12:30"
+    },
+    {
+      "city": "Bagnols-sur-Cèze",
+      "name": "Place Mallet",
+      "address": "Place Mallet, 30200 Bagnols-sur-Cèze",
+      "weekday": 4,
+      "start_time": "17:00",
+      "end_time": "19:00"
+    },
+    {
+      "city": "Sommières",
+      "name": "Place Jean Jaurès",
+      "address": "Pl. Jean Jaurès, 30250 Sommières",
+      "weekday": 5,
+      "start_time": "10:00",
+      "end_time": "12:00"
+    },
+    {
+      "city": "Le Vigan",
+      "name": "Halle du Marché",
+      "address": "Centre-ville, 30120 Le Vigan",
+      "weekday": 6,
+      "start_time": "08:30",
+      "end_time": "11:30"
+    }
+  ]
+}

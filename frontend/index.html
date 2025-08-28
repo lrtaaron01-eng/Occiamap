@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OcciAMAP — Panier local Occitanie</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>OcciAMAP</h1>
+    <p>Vente directe type AMAP · Occitanie</p>
+  </header>
+
+  <section class="container filters">
+    <div class="filter-group">
+      <label for="dept">Département</label>
+      <select id="dept"></select>
+    </div>
+    <div class="filter-group">
+      <label for="city">Ville</label>
+      <input type="text" id="city" placeholder="ex: Alès, Nîmes, Montpellier..." />
+    </div>
+    <div class="filter-group grow">
+      <label for="q">Rechercher</label>
+      <input type="search" id="q" placeholder="ex: panier, légumes, huile..." />
+    </div>
+    <button id="btnRefresh">Actualiser</button>
+  </section>
+
+  <main class="container grid">
+    <section class="catalog" id="catalog"></section>
+    <aside class="cart" id="cart">
+      <h2>Panier</h2>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <label for="pickup">Point de retrait</label>
+        <select id="pickup"></select>
+        <label for="pickupDate">Date de retrait</label>
+        <input type="date" id="pickupDate"/>
+        <label for="custName">Nom</label>
+        <input type="text" id="custName" placeholder="Votre nom"/>
+        <label for="custEmail">Email</label>
+        <input type="email" id="custEmail" placeholder="vous@exemple.fr"/>
+        <div class="total">Total: <span id="total">0.00 €</span></div>
+        <button id="btnOrder">Valider la commande</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="container footer">
+    <small>MVP open-source · Paiement à la remise · Occitanie</small>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
